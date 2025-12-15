@@ -64,4 +64,5 @@ pip install -q transformers torch pillow gradio hf_xet
 
 ## Сссылки
 
+Colab: https://colab.research.google.com/drive/13ZEaFtysW_ZknHRU9SbFxkIcSu4KtXmC?usp=sharing
 Модель: https://huggingface.co/prithivMLmods/Forest-Fire-Detection
