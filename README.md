@@ -49,6 +49,8 @@ pip install -q transformers torch pillow gradio hf_xet
 ## Пример
 См. файл example.py
 
+После запуска файла можно попробовать загрузить изображения из директории /data
+
 ## Метрики
 
 | Класс   | Precision | Recall | F1-Score | Support |
